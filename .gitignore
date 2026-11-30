@@ -1,0 +1,11 @@
+# Dependensi
+node_modules/
+
+# Hasil build
+dist/
+
+# File sistem macOS
+.DS_Store
+
+# Screenshot otomatis hasil tes
+evidence_*.png
